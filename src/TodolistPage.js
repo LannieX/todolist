@@ -1,6 +1,5 @@
 import React, { useEffect } from "react";
 import DialogConfirmDelete from "./components/DialogConfirmDelete";
-import Modal from "@mui/material/Modal";
 
 const TodolistPage = () => {
   const [onAction, setOnAction] = React.useState(null);
